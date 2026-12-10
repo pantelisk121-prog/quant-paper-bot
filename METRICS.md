@@ -1,25 +1,25 @@
 # Quantitative Portfolio Performance & Trade Log
-*Last Updated: `2026-12-08`*
+*Last Updated: `2026-12-10`*
 
 ## 1. Overall Portfolio & Strategy Statistics
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
 | **Starting Capital** | `$10,000.00` | Baseline paper-trading allocation |
-| **Current Total Equity** | `$10,442.46` | Mark-to-market portfolio value |
-| **Cumulative Return** | `+4.42%` | Net return including open positions & slippage |
-| **Annualized Return (CAGR)** | `+16.12%` | Annualized over 73 active trading days (252-day basis) |
+| **Current Total Equity** | `$10,370.40` | Mark-to-market portfolio value |
+| **Cumulative Return** | `+3.70%` | Net return including open positions & slippage |
+| **Annualized Return (CAGR)** | `+13.19%` | Annualized over 74 active trading days (252-day basis) |
 | **Max Drawdown** | `-4.16%` | Largest peak-to-trough equity decline |
-| **Annualized Sharpe Ratio** | `0.96` | Risk-adjusted return (4.0% risk-free benchmark) |
-| **Daily Snapshots Logged** | `73` | Trading days tracked in `daily_performance.csv` |
+| **Annualized Sharpe Ratio** | `0.75` | Risk-adjusted return (4.0% risk-free benchmark) |
+| **Daily Snapshots Logged** | `74` | Trading days tracked in `daily_performance.csv` |
 | **Total Closed Trades** | `4` | Completed round-trip trades (including trims & hedges) |
 | **Win Rate** | `50.00%` | Percentage of closed trades with net profit > $0 |
 | **Profit Factor** | `2.85` | Gross realized profits divided by gross losses |
 | **Total Realized PnL** | `$+357.87` | Cumulative profit/loss from closed trades |
-| **Current Unrealized PnL** | `$+84.59` | Mark-to-market open profit/loss across active positions |
+| **Current Unrealized PnL** | `$+12.53` | Mark-to-market open profit/loss across active positions |
 | **Average PnL per Trade** | `$+89.47` | Mean realized profit/loss per closed trade |
 | **Average Hold Duration** | `19.2 days` | Mean calendar days from entry to exit |
-| **Latest Z-Scores (HD/LOW \| WMT/TGT)** | `-0.7310` \| `-0.3100` | Entry: `±1.75` \| Exit: `±0.50` \| Stop: `±4.00` |
-| **Latest VIX (Regime Filter)** | `21.83` | Rotates to `SPY` above `30.00`; resumes pairs at `<= 25.00` |
+| **Latest Z-Scores (HD/LOW \| WMT/TGT)** | `-1.4357` \| `-0.1247` | Entry: `±1.75` \| Exit: `±0.50` \| Stop: `±4.00` |
+| **Latest VIX (Regime Filter)** | `22.02` | Rotates to `SPY` above `30.00`; resumes pairs at `<= 25.00` |
 
 ---
 
@@ -36,4 +36,4 @@
 ## 3. Currently Open Positions
 | Pair / Asset | Direction | Entry Date | Days Open | Shares | Entry Price(s) | Current Status |
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
-| **HD / LOW** | Long HD / Short LOW | `2026-12-03` | 5 | `14.6027` / `-21.7200` | $354.66 / $238.44 | **OPEN (Active)** |
+| **HD / LOW** | Long HD / Short LOW | `2026-12-03` | 7 | `14.6027` / `-21.7200` | $354.66 / $238.44 | **OPEN (Active)** |
