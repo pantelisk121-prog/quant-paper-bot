@@ -5,21 +5,21 @@
 | Metric | Value | Notes |
 | :--- | :--- | :--- |
 | **Starting Capital** | `$10,000.00` | Baseline paper-trading allocation |
-| **Current Total Equity** | `$10,474.13` | Mark-to-market portfolio value |
-| **Cumulative Return** | `+4.74%` | Net return including open positions & slippage |
-| **Annualized Return (CAGR)** | `+16.37%` | Annualized over 77 active trading days (252-day basis) |
+| **Current Total Equity** | `$10,472.07` | Mark-to-market portfolio value |
+| **Cumulative Return** | `+4.72%` | Net return including open positions & slippage |
+| **Annualized Return (CAGR)** | `+16.29%` | Annualized over 77 active trading days (252-day basis) |
 | **Max Drawdown** | `-4.16%` | Largest peak-to-trough equity decline |
-| **Annualized Sharpe Ratio** | `1.00` | Risk-adjusted return (4.0% risk-free benchmark) |
+| **Annualized Sharpe Ratio** | `0.99` | Risk-adjusted return (4.0% risk-free benchmark) |
 | **Daily Snapshots Logged** | `77` | Trading days tracked in `daily_performance.csv` |
 | **Total Closed Trades** | `4` | Completed round-trip trades (including trims & hedges) |
 | **Win Rate** | `50.00%` | Percentage of closed trades with net profit > $0 |
 | **Profit Factor** | `2.85` | Gross realized profits divided by gross losses |
 | **Total Realized PnL** | `$+357.87` | Cumulative profit/loss from closed trades |
-| **Current Unrealized PnL** | `$+116.26` | Mark-to-market open profit/loss across active positions |
+| **Current Unrealized PnL** | `$+114.20` | Mark-to-market open profit/loss across active positions |
 | **Average PnL per Trade** | `$+89.47` | Mean realized profit/loss per closed trade |
 | **Average Hold Duration** | `19.2 days` | Mean calendar days from entry to exit |
-| **Latest Z-Scores (HD/LOW \| WMT/TGT)** | `-0.6188` \| `+0.1723` | Entry: `±1.75` \| Exit: `±0.50` \| Stop: `±4.00` |
-| **Latest VIX (Regime Filter)** | `24.31` | Rotates to `SPY` above `30.00`; resumes pairs at `<= 25.00` |
+| **Latest Z-Scores (HD/LOW \| WMT/TGT)** | `-0.6955` \| `-0.3558` | Entry: `±1.75` \| Exit: `±0.50` \| Stop: `±4.00` |
+| **Latest VIX (Regime Filter)** | `23.77` | Rotates to `SPY` above `30.00`; resumes pairs at `<= 25.00` |
 
 ---
 
