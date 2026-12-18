@@ -1,5 +1,5 @@
 # Quantitative Portfolio Performance & Trade Log
-*Last Updated: `2026-12-17`*
+*Last Updated: `2026-12-18`*
 
 ## 1. Overall Portfolio & Strategy Statistics
 | Metric | Value | Notes |
@@ -7,10 +7,10 @@
 | **Starting Capital** | `$10,000.00` | Baseline paper-trading allocation |
 | **Current Total Equity** | `$10,489.91` | Mark-to-market portfolio value |
 | **Cumulative Return** | `+4.90%` | Net return including open positions & slippage |
-| **Annualized Return (CAGR)** | `+16.71%` | Annualized over 78 active trading days (252-day basis) |
+| **Annualized Return (CAGR)** | `+16.48%` | Annualized over 79 active trading days (252-day basis) |
 | **Max Drawdown** | `-4.16%` | Largest peak-to-trough equity decline |
-| **Annualized Sharpe Ratio** | `1.03` | Risk-adjusted return (4.0% risk-free benchmark) |
-| **Daily Snapshots Logged** | `78` | Trading days tracked in `daily_performance.csv` |
+| **Annualized Sharpe Ratio** | `1.02` | Risk-adjusted return (4.0% risk-free benchmark) |
+| **Daily Snapshots Logged** | `79` | Trading days tracked in `daily_performance.csv` |
 | **Total Closed Trades** | `5` | Completed round-trip trades (including trims & hedges) |
 | **Win Rate** | `60.00%` | Percentage of closed trades with net profit > $0 |
 | **Profit Factor** | `3.53` | Gross realized profits divided by gross losses |
@@ -18,8 +18,8 @@
 | **Current Unrealized PnL** | `$+0.00` | Mark-to-market open profit/loss across active positions |
 | **Average PnL per Trade** | `$+97.98` | Mean realized profit/loss per closed trade |
 | **Average Hold Duration** | `18.2 days` | Mean calendar days from entry to exit |
-| **Latest Z-Scores (HD/LOW \| WMT/TGT)** | `-0.3709` \| `-0.3348` | Entry: `±1.75` \| Exit: `±0.50` \| Stop: `±4.00` |
-| **Latest VIX (Regime Filter)** | `20.38` | Rotates to `SPY` above `30.00`; resumes pairs at `<= 25.00` |
+| **Latest Z-Scores (HD/LOW \| WMT/TGT)** | `-0.6313` \| `-0.4532` | Entry: `±1.75` \| Exit: `±0.50` \| Stop: `±4.00` |
+| **Latest VIX (Regime Filter)** | `17.39` | Rotates to `SPY` above `30.00`; resumes pairs at `<= 25.00` |
 
 ---
 
